@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакты Окна Горница: адрес, телефоны, режим работы и форма для записи на бесплатный замер.">
+  <title>Контакты — Окна Горница</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__badge">Г</span>
+        <span class="brand__text"><strong>Окна Горница</strong><small>Сочи и Дагомыс</small></span>
+      </a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav class="menu" id="menu">
+        <a data-nav="index.html" href="index.html">Главная</a>
+        <a data-nav="company.html" href="company.html">О компании</a>
+        <a data-nav="uslugi.html" href="uslugi.html">Услуги</a>
+        <a data-nav="portfolio.html" href="portfolio.html">Фото</a>
+        <a data-nav="news.html" href="news.html">Новости</a>
+        <a data-nav="contacts.html" href="contacts.html">Контакты</a>
+      </nav>
+      <a class="phone" href="tel:+79182071696">8 (918) 207-16-96</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <div class="page-hero__box">
+        <div class="page-hero__content">
+          <p class="eyebrow">Контакты</p>
+          <h1>Свяжитесь с нами удобным способом</h1>
+          <p>Можно позвонить сразу, оставить заявку через форму или приехать в офис. Все разделы и контакты сохранены для полноценной демонстрации владельцам.</p>
+        </div>
+        <aside class="hero-card reveal">
+          <h2>Режим работы</h2>
+          <ul>
+            <li>Ежедневно: 09:00–19:00</li>
+            <li>Срочные заявки обрабатываем в день обращения</li>
+            <li>Выезд замерщика по согласованному времени</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="grid-2">
+        <article class="contact-card reveal">
+          <h3>Контактная информация</h3>
+          <ul class="contact-list">
+            <li><strong>Адрес:</strong> г. Сочи, пос. Дагомыс, ул. Гайдара, 3а</li>
+            <li><strong>Телефон:</strong> <a href="tel:+79182071696">8 (918) 207-16-96</a></li>
+            <li><strong>Дополнительный:</strong> <a href="tel:+79189162722">8 (918) 916-27-22</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@oknagorniza.ru">info@oknagorniza.ru</a></li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="tel:+79182071696">Позвонить</a>
+            <a class="btn btn--ghost" href="mailto:info@oknagorniza.ru">Написать</a>
+          </div>
+        </article>
+
+        <form class="lead-form reveal" id="leadForm">
+          <h3>Запись на бесплатный замер</h3>
+          <label>
+            Ваше имя
+            <input type="text" name="name" placeholder="Например, Светлана" required>
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+          </label>
+          <label>
+            Что вас интересует
+            <select name="topic">
+              <option>ПВХ-окна</option>
+              <option>Раздвижные окна</option>
+              <option>Балкон под ключ</option>
+              <option>Нужна консультация</option>
+            </select>
+          </label>
+          <button class="btn btn--secondary btn--wide" type="submit">Отправить заявку</button>
+          <p class="meta">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          <p class="form-success" id="formSuccess" hidden>Спасибо, заявка принята. Мы перезвоним в ближайшее время.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Окна Горница</p>
+      <div class="footer__links">
+        <a href="index.html">Главная</a>
+        <a href="company.html">О компании</a>
+        <a href="uslugi.html">Услуги</a>
+        <a href="news.html">Новости</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
